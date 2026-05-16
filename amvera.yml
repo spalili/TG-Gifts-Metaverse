@@ -1,0 +1,18 @@
+---
+meta:
+  environment: nodejs
+  toolchain:
+    name: npm
+    version: 20
+
+build:
+  skip: false
+  additionalCommands: npm install --prefix server && npm install --prefix client && npm run build --prefix client
+  artifacts:
+    '*': /
+
+run:
+  persistenceMount: /data
+  command: npm start --prefix server
+  containerPort: 3001
+  servicePort: 80

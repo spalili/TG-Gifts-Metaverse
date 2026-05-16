@@ -1,0 +1,24 @@
+{
+  "name": "tma-metaverse-client",
+  "version": "2.0.0",
+  "description": "TMA Metaverse Frontend — Vite + TypeScript + Three.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tonconnect/ui": "^2.0.10",
+    "nipplejs": "^0.10.1",
+    "stats.js": "^0.17.0",
+    "three": "^0.164.1"
+  },
+  "devDependencies": {
+    "@types/stats.js": "^0.17.2",
+    "@types/three": "^0.164.0",
+    "typescript": "^5.4.5",
+    "vite": "^5.3.0"
+  }
+}
